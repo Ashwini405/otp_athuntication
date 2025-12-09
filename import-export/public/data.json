@@ -1,0 +1,4 @@
+{
+  "title": "Public JSON Example",
+  "description": "This data is fetched from the public folder using fetch()."
+}
